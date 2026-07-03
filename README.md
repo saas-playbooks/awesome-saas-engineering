@@ -36,6 +36,7 @@ Start with the core building blocks of your SaaS. · [Browse all →](https://sa
 - [The Twelve-Factor App](https://12factor.net)
 - [Awesome Scalability](https://github.com/binhnguyennus/awesome-scalability)
 - [PostgreSQL Documentation](https://www.postgresql.org/docs/)
+- [Mautic](https://www.mautic.org) - Open-source marketing automation platform for growth teams, campaigns, segmentation, and customer journeys.
 
 ## 🔐 Auth
 
